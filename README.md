@@ -30,8 +30,7 @@ brew install stevenhainley/tap/duckyguard-cli
 Computes a live `0-100` Wi-Fi Trust Score on macOS and Linux using `libpcap` and BSD routing sockets to detect `TunnelVision` (`CVE-2024-3661`, DHCP Option 121 VPN bypass), `mitm6` rogue IPv6 `RDNSS` takeovers, Split-Truth DNS/TLS swaps against pinned DoH, and rogue USB-C Ethernet docks, with OCSF + Wazuh/Sigma output.
 
 ```bash
-# Formula lands alongside FrameEagle v0.1.0 release at stevenhainley/frameeagle:
-# brew install stevenhainley/tap/frameeagle
+brew install stevenhainley/tap/frameeagle
 ```
 
 ---
@@ -42,7 +41,7 @@ Computes a live `0-100` Wi-Fi Trust Score on macOS and Linux using `libpcap` and
 | :--- | :--- | :--- | :--- | :--- |
 | `duckyguard` | Cask | `2.2.0` | Apple silicon, macOS 26+ | [`stevenhainley/duckyguard`](https://github.com/stevenhainley/duckyguard/releases/tag/v2.2.0) (`DuckyGuard-2.2.0.dmg`) |
 | `duckyguard-cli` | Formula | `2.2.0` | macOS (`arm64` / `x86_64`) | [`stevenhainley/duckyguard`](https://github.com/stevenhainley/duckyguard/releases/tag/v2.2.0) (`v2.2.0.tar.gz`) |
-| `frameeagle` | Formula *(slot ready)* | `0.1.0` | macOS & Linux (`C++20`) | `stevenhainley/frameeagle` *(pending `v0.1.0` tag)* |
+| `frameeagle` | Formula | `0.1.0` | macOS & Linux (`C++20`) | [`stevenhainley/frameeagle`](https://github.com/stevenhainley/frameeagle/releases/tag/v0.1.0) (`v0.1.0.tar.gz`) |
 
 ---
 
