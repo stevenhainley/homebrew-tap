@@ -1,5 +1,5 @@
 class DuckyguardCli < Formula
-  desc "Headless CLI for DuckyGuard policy management, OCSF export, and audit verification"
+  desc "Headless CLI for DuckyGuard policy, OCSF export, and audit verification"
   homepage "https://github.com/stevenhainley/duckyguard"
   url "https://github.com/stevenhainley/duckyguard/archive/refs/tags/v2.2.0.tar.gz"
   sha256 "d45b8e865249ec8edb59917f5b87a746a36336e3fd5f7d5ee75d8120a6c41ba3"

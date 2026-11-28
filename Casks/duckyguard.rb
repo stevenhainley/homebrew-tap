@@ -12,8 +12,8 @@ cask "duckyguard" do
     strategy :github_latest
   end
 
-  depends_on macos: :tahoe
   depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "DuckyGuard.app"
 
