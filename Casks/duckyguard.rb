@@ -12,14 +12,14 @@ cask "duckyguard" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
   depends_on arch: :arm64
 
   app "DuckyGuard.app"
 
   postflight_steps do
     run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "#{appdir}/DuckyGuard.app"],
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/DuckyGuard.app"],
         must_succeed:   false,
         writable_paths: ["DuckyGuard.app"],
         writable_base:  :appdir

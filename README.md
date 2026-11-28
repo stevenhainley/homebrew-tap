@@ -6,6 +6,7 @@ Official [Homebrew](https://brew.sh) tap for macOS endpoint and network security
 
 ```bash
 brew tap stevenhainley/tap
+brew trust stevenhainley/tap   # Homebrew 7+ third-party cask trust
 ```
 
 ### DuckyGuard 2.2.0 (macOS Menu-Bar App)
