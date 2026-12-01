@@ -1,8 +1,8 @@
 class Frameeagle < Formula
   desc "C++20 Wi-Fi Trust Score, CVE-2024-3661 VPN-bypass, and split-truth verifier"
   homepage "https://github.com/stevenhainley/frameeagle"
-  url "https://github.com/stevenhainley/frameeagle/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "3199ea770206430439d82dbdcd6a4c2cfde7f00a9053edb8384bd65ab0e19cae"
+  url "https://github.com/stevenhainley/frameeagle/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "0a6520a8984b13e09b3cd9028385c963185b76514f02c59733f488d7a4200bc2"
   license "MIT"
 
   depends_on "cmake" => :build
